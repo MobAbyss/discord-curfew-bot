@@ -1,0 +1,16 @@
+{
+  "name": "discord-curfew-bot",
+  "version": "1.0.0",
+  "description": "Bot de toque de recolher para Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
